@@ -1,0 +1,52 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# Logs and runtime data
+*.log
+logs/
+temp/
+
+# Secrets (Add specific local config files here)
+.env
+.env.local
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Help/Docs (Optional: if you don't want the auto-generated help file)
+# HELP.md
+
+# If using JRebel or other plugins
+*.rebel.xml
